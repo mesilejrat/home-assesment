@@ -9,5 +9,5 @@ import java.util.List;
 
 @Repository
 public interface BetRepository extends JpaRepository<Bet, Long> {
-    List<Bet> findBetsByEventIdAndBetStatus(Long eventId, BetStatus betStatus);
+    List<Bet> findBetsByEventIdAndBetStatus(String eventId, BetStatus betStatus);
 }

@@ -33,7 +33,7 @@ public class EventOutcomeListener {
     private void handleMessages(AbstractEventPayload message) {
 
         if(message instanceof EventDto eventDto) {
-            List<Bet> bets = betRepository.findBetsByEventIdAndBetStatus(Long.valueOf(message.getEventID()), UNSETTLED);
+            List<Bet> bets = betRepository.findBetsByEventIdAndBetStatus(message.getEventID(), UNSETTLED);
             if(bets.isEmpty()){
                 log.info("No unsettled bet found with event id {} ", eventDto.getEventID());
                 return;

@@ -30,7 +30,7 @@ class EventOutcomeListenerTest {
         // Arrange
         EventDto dto = new EventDto();
         dto.setEventID("5");
-        when(repository.findBetsByEventIdAndBetStatus(eq(5L), any())).thenReturn(List.of());
+        when(repository.findBetsByEventIdAndBetStatus(eq("5"), any())).thenReturn(List.of());
 
         // Act
         listener.onMessage(dto);
@@ -49,7 +49,7 @@ class EventOutcomeListenerTest {
         EventDto dto = new EventDto();
         dto.setEventID("5");
         List<Bet> bets = List.of(new Bet());
-        when(repository.findBetsByEventIdAndBetStatus(eq(5L), any())).thenReturn(bets);
+        when(repository.findBetsByEventIdAndBetStatus(eq("5"), any())).thenReturn(bets);
 
         // Act
         listener.onMessage(dto);
