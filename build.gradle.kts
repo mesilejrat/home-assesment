@@ -6,7 +6,7 @@ plugins {
 
 group = "com.sportygroup"
 version = "0.0.1-SNAPSHOT"
-description = "homeassesment"
+description = "homeassessment"
 
 
 java {

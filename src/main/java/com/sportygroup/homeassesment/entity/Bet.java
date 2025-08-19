@@ -33,13 +33,13 @@ public class Bet {
     private Long userId;
 
     @Column(name = "event_id")
-    private Long eventId;
+    private String eventId;
 
     @Column(name = "event_market_id")
-    private Long eventMarketId;
+    private String eventMarketId;
 
     @Column(name = "event_winner_id")
-    private Long eventWinnerId;
+    private String eventWinnerId;
 
     @Column(name = "bet_amount")
     private BigDecimal betAmount;

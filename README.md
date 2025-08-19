@@ -1,4 +1,4 @@
-# Sporty Backend Project —> Sports Betting Settlement Service
+# Sporty Backend Project: Sports Betting Settlement Service
 
 Last updated: 2025-08-19
 
@@ -50,13 +50,14 @@ Prerequisites: Docker and Docker Compose.
 1) Clone and run
 
 ```bash
-git clone https://github.com/mesilejrat/sporty-backend-project.git
-cd sporty-backend-project
+git clone https://github.com/mesilejrat/home-assessment
+cd home-assessment
 docker compose up --build
 ```
 
 2) Services and ports
 - App: http://localhost:8088
+- Swagger: http://localhost:8088/swagger-ui/index.html
 - Kafka (external listener): localhost:9094
 - Kafka UI: http://localhost:8081
 - Database UI: http://localhost:8088/h2-console
@@ -111,7 +112,7 @@ docker compose up -d zookeeper kafka kafka-ui
 ## Configuration
 Main properties (see src/main/resources/application.properties):
 - spring.kafka.bootstrap-servers: default localhost:9094
-- spring.kafka.consumer.group-id: homeassesment-group
+- spring.kafka.consumer.group-id: homeassessment-group
 - app.kafka.topic.bet-events: event-outcomes
 - H2: jdbc:h2:mem:testdb
 
@@ -228,7 +229,7 @@ Tests include unit coverage for controllers, services, producers, and consumers.
 - Dockerfile, docker-compose.yml
 - docs/
   - Home Assignment Backend Engineer - Kafka & RocketMQ..pdf
-- src/main/java/com/sportygroup/homeassesment
+- src/main/java/com/sportygroup/homeassessment
   - controller/ (BetController, EventOutcomeController)
   - service/ (SportBetsService, RocketMqMockedService)
   - kafka/ (producer, consumer, config)
@@ -242,4 +243,4 @@ Tests include unit coverage for controllers, services, producers, and consumers.
 
 ## Notes
 - Default topic: event-outcomes
-- Default consumer group: homeassesment-group
+- Default consumer group: homeassessment-group

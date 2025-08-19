@@ -41,11 +41,11 @@ services:
     networks:
       - backend
 
-  homeassesment:
+  home-assesment:
     build:
       context: .
       dockerfile: Dockerfile
-    container_name: homeassesment
+    container_name: home-assesment
     depends_on:
       - kafka
     ports:
